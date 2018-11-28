@@ -53,7 +53,12 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 <br /><br /><br />
 
 ## Step-By-Step how to use morpheus to capture HTTP tcp Headers
-![pic](http://i65.tinypic.com/2hyuh3n.jpg)
+![pic](http://i66.tinypic.com/28iu8b6.png)
+![pic](http://i63.tinypic.com/245hj50.png)
+![pic](http://i63.tinypic.com/2vjsg89.png)
+![pic](http://i68.tinypic.com/of92z9.png)
+![pic](http://i67.tinypic.com/xd6ut2.png)
+![pic](http://i68.tinypic.com/2vn2ag3.png)
 
 <br /><br /><br />
 
