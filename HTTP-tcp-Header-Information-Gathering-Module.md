@@ -1,24 +1,24 @@
 <br />
 
-## Definition - What does HTTP Header mean?
+### Definition - What does HTTP Header mean?
 HTTP Headers are the name or value pairs that are displayed in the request and response messages of message headers for Hypertext Transfer Protocol (HTTP). Usually, the Header name and the values are separated by a single colon. HTTP Headers are an integral part of HTTP requests and responses. In simpler terms, HTTP Headers are the code that transfers data between a Web server and a browser.
 
 ![pic](http://i64.tinypic.com/2vu109l.png)
 <br />
 
-## Why capture target HTTP tcp Headers?
+### Why capture target HTTP tcp Headers?
 Some Headers influence how the browser works, like instructing the browser to no-cache (Cache-Control) the webpage into local cache, displays client and server ip address(s), domain names, dns records, target browser language accepted (Accept-Language), proxy's ip address(s), etc.. The User-Agente string also allow us to know the browser in use, is version, the operative system of target machine, etc.
 
 ![pic](http://i66.tinypic.com/311x6kz.png)
 <br /><br />
 
-## In what scenario this kind of information its ussefull?
+### In what scenario this kind of information its ussefull?
 This kind of information gathering pros-exploitation (before any exploitation technic be attempted) can be ussefull in provinding information about target browser version installed that could lead to one entry point into target system. Let's suppose target browser in use is Firefox/52.0 version, with that kind of information in our side, the attacker knows that target browser its vulnerable to all exploits for Firefox since version 52.0 untill Firefox current version 63.0.3, or simple provide one way to know what operative system does the target use, before sending a wrong payload arch to target and the agent does not get executed ..
 
 ![pic](http://i66.tinypic.com/e98c2r.png)
 <br /><br />
 
-## How does morpheus tool actually captures target HTTP tcp Headers?
+### How does morpheus tool actually captures target HTTP tcp Headers?
 Morpheus tool will use ettercap (backend appl) ARP poison to redirect target tcp traffic through our attacker machine (MITM).
 Then one ettercap filter (writen by me) will regex search inside captured packets for the Headers strings, present them in real time (as they are captured) into morpheus terminal windows and triggers one warning sound if any capture occours (if configurated). Finally stores all captures into attackers **../morpheus/logs** folder for later review.<br />
 ![pic](http://i68.tinypic.com/mi185c.jpg)
@@ -27,7 +27,7 @@ Then one ettercap filter (writen by me) will regex search inside captured packet
 - [Norton security - what-is-a-man-in-the-middle-attack?](https://us.norton.com/internetsecurity-wifi-what-is-a-man-in-the-middle-attack.html)
 <br />
 
-## It is possible any kind of 'On The Fly' exploitation using morpheus?
+### It is possible any kind of 'On The Fly' exploitation using morpheus?
 Yes... But **NOT** using morpheus 'HTTP tcp Header information gathering' module (the one that have trigger the written of this article).
 In some scenaries its possible (with the help of one ettercap filter) to capture target tcp packet before it arrives to target machine
 and inject backdoor's into [body] html tags, or instruct on-the-fly target browser to not use XSS protection mechanisms by using
@@ -38,21 +38,21 @@ and inject backdoor's into [body] html tags, or instruct on-the-fly target brows
 - [cranklin - prank-hacking-your-co-workers-for-fun](https://cranklin.wordpress.com/2011/10/13/prank-hacking-your-co-workers-for-fun-2/)
 <br /><br />
 
-## It is possible to stop this kind of attacks from occouring?
+### It is possible to stop this kind of attacks from occouring?
 yes.. Using software that protects the ARP cache locally and prevents man-in-the-middle (MITM) attacks, or recent browser security
 mechanisms like HSTS or HTTPS_everywere (plug-in), etc. 'Can prevent this type of attacks from happening'.
 
 ![pic](http://i68.tinypic.com/zwar08.jpg)
 <br />
 
-## Can this technics be reproduced under HTTPS?
+### Can this technics be reproduced under HTTPS?
 yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that has the ability to bypass HSTS browser secure mechanisms and capture/decode HTTPS traffic through a proxy (dns2proxy can be used for that purpose), Or MITMF framework. But morpheus by default did NOT have implemented this kind of technics..
 
 ---
 
 <br /><br /><br />
 
-## Step-By-Step how to use morpheus to capture HTTP tcp Headers
+### Step-By-Step how to use morpheus to capture HTTP Headers
 ![pic](http://i66.tinypic.com/28iu8b6.png)
 ![pic](http://i63.tinypic.com/245hj50.png)
 ![pic](http://i63.tinypic.com/2vjsg89.png)
@@ -62,7 +62,7 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 
 <br /><br /><br />
 
-## Reverse enginnering morpheus module
+### Reverse enginnering morpheus module
 - **The filter ( /root/morpheus/filters/IG.eft )**<br />
 https://github.com/r00t-3xp10it/morpheus/blob/master/filters/IG.eft
 
@@ -157,7 +157,7 @@ https://github.com/r00t-3xp10it/morpheus/blob/master/bin/IG.sh
 
 ---
 
-## SuspiciousShellActivity - RedTeam @2018
+### SuspiciousShellActivity - RedTeam @2018
 #### Special Thanks: shanty damayanti (help with the article, video tutorial and testings)
 
       
