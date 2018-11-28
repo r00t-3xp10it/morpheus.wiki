@@ -52,7 +52,7 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 
 <br /><br /><br />
 
-### Step-By-Step how to use morpheus to capture HTTP Headers
+### Step-By-Step how to use morpheus to capture HTTP Headers<br />
 ![pic](http://i66.tinypic.com/28iu8b6.png)
 ![pic](http://i63.tinypic.com/245hj50.png)
 ![pic](http://i63.tinypic.com/2vjsg89.png)
