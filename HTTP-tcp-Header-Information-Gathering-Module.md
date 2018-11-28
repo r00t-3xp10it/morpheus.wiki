@@ -1,5 +1,3 @@
-<br />
-
 ### Definition - What does HTTP Header mean?
 HTTP Headers are the name or value pairs that are displayed in the request and response messages of message headers for Hypertext Transfer Protocol (HTTP). Usually, the Header name and the values are separated by a single colon. HTTP Headers are an integral part of HTTP requests and responses. In simpler terms, HTTP Headers are the code that transfers data between a Web server and a browser.
 
@@ -12,8 +10,8 @@ Some Headers influence how the browser works, like instructing the browser to no
 ![pic](http://i66.tinypic.com/311x6kz.png)
 <br /><br />
 
-### In what scenario this kind of information its ussefull?
-This kind of information gathering pros-exploitation (before any exploitation technic be attempted) can be ussefull in provinding information about target browser version installed that could lead to one entry point into target system. Let's suppose target browser in use is Firefox/52.0 version, with that kind of information in our side, the attacker knows that target browser its vulnerable to all exploits for Firefox since version 52.0 untill Firefox current version 63.0.3, or simple provide one way to know what operative system does the target use, before sending a wrong payload arch to target and the agent does not get executed ..
+### In what scenario this kind of information its usefull?
+This kind of information gathering pros-exploitation (before any exploitation technic be attempted) can be usefull in provinding information about target browser version installed that could lead to one entry point into target system. Let's suppose target browser in use is Firefox/52.0 version, with that kind of information in our side, the attacker knows that target browser its vulnerable to all exploits for Firefox since version 52.0 untill Firefox current version 63.0.3, or simple provide one way to know what operative system does the target use, before sending a wrong payload arch to target and the agent does not get executed ..
 
 ![pic](http://i66.tinypic.com/e98c2r.png)
 <br /><br />
