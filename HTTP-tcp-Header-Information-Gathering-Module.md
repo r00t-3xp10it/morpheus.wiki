@@ -1,4 +1,4 @@
-### Article Glosario
+### Article Glossario
 [1] [A little history about this module Develop/Objectives/Info](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#definition---what-does-http-header-mean)<br />
 [2] [Step by step how to use Morpheus tool to capture http headers](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#step-by-step-how-to-use-morpheus-to-capture-http-headers)<br />
 [3] [Reverse enginnering Morpheus HTTP Headers capture module](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#reverse-enginnering-morpheus-module)<br />
@@ -56,7 +56,7 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 
 ![pic](http://i63.tinypic.com/245g8w3.png)
 <br />
-[0] [Article Glosario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glosario)<br />
+[0] [Article Glossario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glosario)<br />
 
 ---
 
@@ -75,7 +75,7 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 #### HTTP tcp Headers Information Gathering - video tutorial
 https://youtube/blablabla/notDoneYet
 
-[0] [Article Glosario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glosario)<br />
+[0] [Article Glossario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glosario)<br />
 
 ---
 
@@ -174,7 +174,7 @@ https://github.com/r00t-3xp10it/morpheus/blob/master/bin/IG.sh
 
 <br /><br />
 
-[0] [Article Glosario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glosario)<br />
+[0] [Article Glosario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glossario)<br />
 
 ---
 
