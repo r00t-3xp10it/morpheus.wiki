@@ -58,6 +58,10 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 ![pic](http://i67.tinypic.com/xd6ut2.png)
 ![pic](http://i68.tinypic.com/2vn2ag3.png)
 
+<br /><br />
+
+[video tutorial](https://youtube)
+
 <br /><br /><br />
 
 ### Reverse enginnering morpheus module
@@ -134,9 +138,9 @@ https://github.com/r00t-3xp10it/morpheus/blob/master/bin/IG.sh
 
 <br />
 
-- **[Morpheus.sh] Ettercap ARP-poison + filter (IG.eft) + auxiliary (IG.sh)**
+- **Ettercap ARP-poison + filter (IG.eft) + auxiliary (IG.sh)**
 
-      xterm -T "Morpheus - http tcp header info gathering" -geometry 109x27 -e "cd /root && ./IG.sh" & ettercap -T -Q -i wlan0 -F /root/IG.ef -M ARP /// ///
+      xterm -T "http tcp header info gathering" -geometry 109x27 -e "cd /root && ./IG.sh" & ettercap -T -Q -i wlan0 -F /root/IG.ef -M ARP /// ///
 
 <br />
 
