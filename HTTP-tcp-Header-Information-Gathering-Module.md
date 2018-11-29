@@ -62,6 +62,7 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 
 #### HTTP tcp Headers Information Gathering - video tutorial
 https://youtube/blablabla/notDoneYet
+
 ---
 
 <br /><br /><br />
