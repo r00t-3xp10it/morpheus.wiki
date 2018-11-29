@@ -1,3 +1,8 @@
+### Glosario
+[1] [Definition - What does HTTP Header mean?](https://github.com/r00t-3xp10it/)<br />
+
+
+
 ### Definition - What does HTTP Header mean?
 HTTP Headers are the name or value pairs that are displayed in the request and response messages of message headers for Hypertext Transfer Protocol (HTTP). Usually, the Header name and the values are separated by a single colon. HTTP Headers are an integral part of HTTP requests and responses. In simpler terms, HTTP Headers are the code that transfers data between a Web server and a browser.
 
