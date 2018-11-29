@@ -37,7 +37,7 @@ Then one ettercap filter (writen by me) will regex search inside captured packet
 Yes... But **NOT** using morpheus 'HTTP tcp Header information gathering' module (the one that have trigger the written of this article).
 In some scenaries its possible (with the help of one ettercap filter) to capture target tcp packet before it arrives to target machine
 and inject backdoor's into [body] html tags, or instruct on-the-fly target browser to not use XSS protection mechanisms by using
-**replace() ettercap filter syntax** to replace the XSS Header value from protecting one user to turn that setting off.. Another scenario will be capture target's auth cookies and autenticate yourself into website beeing visited by using cookie hijacking technic ..
+**replace() ettercap filter syntax** to replace the XSS Header value from protecting one user to turn that setting off.. Another scenario will be capture target's auth cookies and autenticate attacker into the website beeing visited using the cookie hijacking technic ..
 ![pic](http://i67.tinypic.com/n4jcq8.png)
 
 #### Some examples:
