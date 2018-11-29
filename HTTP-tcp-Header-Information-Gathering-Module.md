@@ -1,6 +1,6 @@
 ### Article Glossario
 [1] [A little history about this module Develop/Objectives/Info](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#definition---what-does-http-header-mean)<br />
-[2] [Step by step how to use Morpheus tool to capture http headers](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#step-by-step-how-to-use-morpheus-to-capture-http-headers)<br />
+[2] [Step by step how to use Morpheus tool to capture HTTP Headers](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#step-by-step-how-to-use-morpheus-to-capture-http-headers)<br />
 [3] [Reverse enginnering Morpheus HTTP Headers capture module](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#reverse-enginnering-morpheus-module)<br />
 
 ---
