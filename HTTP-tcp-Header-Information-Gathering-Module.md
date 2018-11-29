@@ -161,7 +161,7 @@ https://github.com/r00t-3xp10it/morpheus/blob/master/bin/IG.sh
 
       nano /etc/ettercap/etter.conf
 
-[pic](http://i66.tinypic.com/ejj3aw.png)
+![pic](http://i66.tinypic.com/ejj3aw.png)
 
 - **Ettercap (ARP-poison) + Filter (IG.eft) + Auxiliary (IG.sh)**
 
