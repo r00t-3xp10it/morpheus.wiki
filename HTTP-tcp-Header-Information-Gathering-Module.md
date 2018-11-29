@@ -13,7 +13,7 @@ HTTP Headers are the name or value pairs that are displayed in the request and r
 <br />
 
 ### Why capture target HTTP tcp Headers?
-Some Headers influence how the browser works, like instructing the browser to no-cache (Cache-Control) the webpage into local cache, displays client and server ip address(s), domain names, dns records, target browser language accepted (Accept-Language), proxy's ip address(s), displays cookies, etc.. The User-Agente string also allow us to know the browser in use, is version, the operative system of target machine, etc.
+Some Headers influence how the browser works, like instructing the browser to no-cache (Cache-Control) the webpage into local cache, displays client and server ip address(s), domain names, dns records, target browser language accepted (Accept-Language), proxy's ip addr(s), auth cookies, etc.. The User-Agente string also allow us to know the browser in use, is version, the operative system of target machine, etc.
 
 ![pic](http://i66.tinypic.com/311x6kz.png)
 <br /><br />
