@@ -174,11 +174,12 @@ https://github.com/r00t-3xp10it/morpheus/blob/master/bin/IG.sh
       ìnurl:http://
 
 #### Some examples:
+- http://tinypic.com/
 - http://apple.com.fi/pt/
-- http://www.cm-lisboa.pt/
-- http://www.payshop.com/
-- http://www.carris.pt/pt/carreiras/
-- http://www.portaldasfinancas.gov.pt/at/html/index.html
+- http://www.governo.gov.pt/
+- http://www.cm-odivelas.pt/
+- http://www.cm-monchique.pt/
+- http://www.portaldasfinancas.gov.pt/
 
 <br /><br />
 
