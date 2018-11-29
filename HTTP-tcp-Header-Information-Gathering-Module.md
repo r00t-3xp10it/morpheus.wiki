@@ -26,7 +26,7 @@ This kind of information gathering pros-exploitation (before any exploitation te
 
 ### How does morpheus tool actually captures target HTTP tcp Headers?
 Morpheus tool will use ettercap (backend appl) ARP poison to redirect target tcp traffic through our attacker machine (MITM).
-Then one ettercap filter (writen by me) will regex search inside captured packets for the Headers strings, present them in real time (as they are captured) into morpheus terminal windows and triggers one warning sound if any capture occours (if configurated). Finally stores all captures into attackers **../morpheus/logs** folder for later review.<br />
+Then one ettercap filter (writen by me) will regex search inside captured packets for the Headers strings, displays them in real time (as they are captured) into morpheus terminal windows and triggers one warning sound if any capture occours (if configurated). Finally stores all captures into attackers **../morpheus/logs** folder for later review.<br />
 ![pic](http://i68.tinypic.com/mi185c.jpg)
 
 #### further reading:
