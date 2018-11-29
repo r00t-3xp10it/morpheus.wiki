@@ -56,7 +56,7 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 
 ![pic](http://i63.tinypic.com/245g8w3.png)
 <br />
-[0] [Article Glossario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glosario)<br />
+[0] [Article Glossario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glossario)<br />
 
 ---
 
@@ -75,7 +75,7 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 #### HTTP tcp Headers Information Gathering - video tutorial
 https://youtube/blablabla/notDoneYet
 
-[0] [Article Glossario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glosario)<br />
+[0] [Article Glossario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glossario)<br />
 
 ---
 
@@ -176,7 +176,7 @@ https://github.com/r00t-3xp10it/morpheus/blob/master/bin/IG.sh
 
 <br /><br />
 
-[0] [Article Glosario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glossario)<br />
+[0] [Article Glossario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glossario)<br />
 
 ---
 
