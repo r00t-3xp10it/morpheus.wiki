@@ -30,7 +30,7 @@ Then one ettercap filter (writen by me) will regex search inside captured packet
 ![pic](http://i68.tinypic.com/mi185c.jpg)
 
 #### further reading:
-- [Norton security - What is a man-in-the-middle attack?](https://us.norton.com/internetsecurity-wifi-what-is-a-man-in-the-middle-attack.html)
+- [Norton security - What is a man-in-the-middle (MITM) attack?](https://us.norton.com/internetsecurity-wifi-what-is-a-man-in-the-middle-attack.html)
 <br />
 
 ### It is possible any kind of 'On The Fly' exploitation using morpheus?
