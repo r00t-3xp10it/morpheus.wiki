@@ -58,6 +58,8 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 ![pic](http://i67.tinypic.com/xd6ut2.png)
 ![pic](http://i68.tinypic.com/2vn2ag3.png)
 
+[This article logfile can be review were:](https://gist.github.com/r00t-3xp10it/00b2c10027124eb8ec5ce50d2a70e7b6)
+
 <br /><br />
 
 [video tutorial](https://youtube)
