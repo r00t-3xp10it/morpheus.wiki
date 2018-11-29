@@ -186,6 +186,13 @@ https://github.com/r00t-3xp10it/morpheus/blob/master/bin/IG.sh
 
 ---
 
+### Usefull Links:
+
+- Report bugs: [https://github.com/r00t-3xp10it/morpheus/issues](https://github.com/r00t-3xp10it/morpheus/issues)
+- Scripting tutorials: [https://github.com/r00t-3xp10it/morpheus/issues?](https://github.com/r00t-3xp10it/morpheus/issues?q=is%3Aissue+is%3Aopen+label%3A%22framework+tutorials%22)
+
+<br />
+
 ### SuspiciousShellActivity - RedTeam @2018
 #### Special Thanks: shanty damayanti (help with the article, video tutorial and testings)
 
