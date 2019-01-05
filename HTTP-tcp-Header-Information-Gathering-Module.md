@@ -73,7 +73,7 @@ yes.. with the help of external programs like: sslstrip+ (by Leonardo Nve) that 
 [This article logfile can be review were:](https://gist.github.com/r00t-3xp10it/00b2c10027124eb8ec5ce50d2a70e7b6)
 
 #### HTTP tcp Headers Information Gathering - video tutorial
-https://youtube/blablabla/notDoneYet
+[video tutorial](https://youtu.be/pVPcf9OlWUQ)
 
 [0] [Article Glossario](https://github.com/r00t-3xp10it/morpheus/wiki/HTTP-tcp-Header-Information-Gathering-Module#article-glossario)<br />
 
